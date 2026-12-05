@@ -1,0 +1,35 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-05T22:22:30.692Z",
+        "reason": "Claude: measured every text/background pair, all ≥6.0:1 (AA)"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "policies.html"
+        ],
+        "createdAt": "2026-12-05T22:22:30.710Z",
+        "reason": "Claude: measured every text/background pair, all ≥6.0:1 (AA)"
+      },
+      {
+        "rule": "gray-on-color",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-05T22:22:30.725Z",
+        "reason": "Claude: green band text #c8d9cf/#d6e2da on #1f4a39 measured 6.8-7.5:1"
+      }
+    ]
+  }
+}
