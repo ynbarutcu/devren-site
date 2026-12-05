@@ -29,6 +29,15 @@
         ],
         "createdAt": "2026-12-05T22:22:30.725Z",
         "reason": "Claude: green band text #c8d9cf/#d6e2da on #1f4a39 measured 6.8-7.5:1"
+      },
+      {
+        "rule": "kicker-above-heading",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-05T22:24:03.398Z",
+        "reason": "Claude: remaining labels are eBay condition badges (New/Used) above card titles, domain-appropriate"
       }
     ]
   }

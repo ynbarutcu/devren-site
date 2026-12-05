@@ -1,15 +1,15 @@
 :root {
-  --paper: #f5f1e8;
-  --paper-2: #ece6d8;
+  --paper: #e6ede8;
+  --paper-2: #d7e2da;
   --ink: #1d1c1a;
   --ink-2: #55524b;
-  --line: #d9d1bf;
+  --line: #c5d3c9;
   --green: #1f4a39;
   --green-2: #2c6550;
   --tag: #e9b949;
   --max: 1120px;
-  --serif: "Fraunces", Georgia, serif;
-  --sans: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif: "Young Serif", Georgia, serif;
+  --sans: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -28,7 +28,7 @@ img, svg { display: block; }
 /* header */
 .top {
   position: sticky; top: 0; z-index: 10;
-  background: rgba(245, 241, 232, 0.92);
+  background: rgba(230, 237, 232, 0.92);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--line);
 }
@@ -55,8 +55,7 @@ img, svg { display: block; }
 /* hero */
 .hero { padding: 88px 0 72px; border-bottom: 1px solid var(--line); }
 .hero .wrap { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 56px; align-items: center; }
-.eyebrow { font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--green-2); margin: 0 0 18px; }
-h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.08; margin: 0; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.1; margin: 0; }
 h1 { font-size: clamp(44px, 6.4vw, 78px); letter-spacing: -0.02em; }
 .hero p.lede { font-size: 20px; color: var(--ink-2); max-width: 34ch; margin: 24px 0 32px; }
 .hero .actions { display: flex; gap: 12px; flex-wrap: wrap; }
@@ -77,7 +76,7 @@ h2 { font-size: clamp(32px, 4vw, 48px); letter-spacing: -0.015em; }
 @media (max-width: 860px) { .cats { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 520px) { .cats { grid-template-columns: 1fr; } }
 .cat {
-  position: relative; background: #fffdf8; border: 1px solid var(--line);
+  position: relative; background: #ffffff; border: 1px solid var(--line);
   border-radius: 14px; padding: 24px; min-height: 210px;
   display: flex; flex-direction: column; justify-content: space-between;
   text-decoration: none; transition: transform .15s, box-shadow .15s;
@@ -89,7 +88,7 @@ h2 { font-size: clamp(32px, 4vw, 48px); letter-spacing: -0.015em; }
 .cat .go { position: absolute; top: 22px; right: 22px; font-size: 13px; font-weight: 600; color: var(--green-2); }
 
 /* condition */
-.cond { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: #fffdf8; }
+.cond { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: #ffffff; }
 @media (max-width: 860px) { .cond { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 520px) { .cond { grid-template-columns: 1fr; } }
 .cond div { padding: 24px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
@@ -98,11 +97,10 @@ h2 { font-size: clamp(32px, 4vw, 48px); letter-spacing: -0.015em; }
 .cond p { margin: 0; color: var(--ink-2); font-size: 15px; }
 
 /* steps */
-.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; counter-reset: s; }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
 @media (max-width: 860px) { .steps { grid-template-columns: 1fr; gap: 28px; } }
 .step { border-top: 2px solid var(--ink); padding-top: 20px; }
-.step::before { counter-increment: s; content: "0" counter(s); font: 600 14px/1 var(--sans); color: var(--green-2); letter-spacing: .1em; }
-.step h3 { font-size: 24px; margin: 14px 0 8px; }
+.step h3 { font-size: 24px; margin: 0 0 8px; }
 .step p { margin: 0; color: var(--ink-2); }
 
 /* about */
@@ -139,4 +137,4 @@ footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
 .policy h3 { font-size: 20px; margin: 24px 0 6px; }
 .policy p, .policy li { color: #34322e; }
 .policy .toc { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
-.policy .toc a { font-size: 14px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; background: #fffdf8; }
+.policy .toc a { font-size: 14px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; background: #ffffff; }
